@@ -13,6 +13,13 @@ This repository contains comprehensive documentation for Three.js Shading Langua
   - Common error patterns and solutions
   - GLSL to TSL migration guide
 
+- **demo.html** - Live interactive demo showcasing:
+  - Modern TSL syntax with proper imports
+  - Animated vertex displacement using `time`
+  - Fresnel rim lighting effect
+  - Time-based color gradients
+  - Proper WebGPU renderer initialization
+
 ## Key Updates (r181+)
 
 ### Critical Deprecations
@@ -56,12 +63,24 @@ This documentation serves as:
 
 ## Usage
 
+### Documentation
 Refer to `TSL_AI_RULES.md` for:
 - Complete API reference
 - Code examples
 - Error pattern solutions
 - Performance optimization tips
 - Compute shader patterns
+
+### Live Demo
+Open `demo.html` in a WebGPU-compatible browser to see modern TSL in action:
+- Chrome/Edge 113+ (WebGPU enabled by default)
+- Firefox Nightly (enable WebGPU in about:config)
+
+The demo features an animated sphere with:
+- Wave displacement using `time` (modern approach)
+- Dynamic fresnel rim lighting
+- Oscillating color gradients
+- All using the latest non-deprecated TSL syntax
 
 ## Version
 
